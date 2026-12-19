@@ -1,0 +1,31 @@
+# Environment variables & API keys (never commit!)
+.env
+.env.*
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Local Qdrant vector database
+telangana_qdrant_db/
+
+# Generated data & large source documents (optional: remove if you want to push them)
+data/
+*.pdf
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Streamlit local secrets / cache
+.streamlit/secrets.toml
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

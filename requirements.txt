@@ -1,0 +1,23 @@
+# Core LangChain & Document Processing
+langchain>=0.3.0
+langchain-core
+langchain-community
+langchain-text-splitters
+pymupdf                    # Fast, clean PDF extraction (if your doc is PDF)
+python-docx                # If your doc is a .docx Word file
+
+# Vector Store & Hybrid Search (Dense + BM25 via FastEmbed)
+qdrant-client[fastembed]>=1.14.2
+
+# Embeddings & Reranking (optional cross-encoder boost)
+sentence-transformers      # For cross-encoder reranking if needed
+
+# LLM Inference
+langchain-groq
+groq
+
+# Utilities
+python-dotenv
+
+# frontend
+streamlit
